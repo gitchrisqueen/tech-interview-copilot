@@ -1,7 +1,5 @@
 {
   "worktree": {
-    "symlinkDirectories": [
-      "node_modules"
-    ]
+    "symlinkDirectories": ["node_modules"]
   }
 }
