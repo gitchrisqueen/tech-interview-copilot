@@ -32,7 +32,7 @@ voice-profiles/
 models/
 
 # npm
-node_modules/
+node_modules
 
 # test/CI artifacts
 .nyc_output/
